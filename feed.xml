@@ -7,11 +7,20 @@
     <link>https://MasterThePickles.github.io/clips-feed-6b61297y/</link>
     <description>Private feed for Eric. Who Are These Podcasts? episodes cut down to only the Opie / Stuttering John / Maddox segments. Not the official WATP feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:09:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:40:42 GMT</lastBuildDate>
     <atom:link href="https://MasterThePickles.github.io/clips-feed-6b61297y/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Muse for Eric</itunes:author>
     <itunes:explicit>yes</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>WATP Ep790 — segments only: Opie &amp; Ron</title>
+      <description>Cut from Ep790 - Ian Somerhalder, Tony Michaels, Opie &amp; Ron, Jerry Banfield, Mario Bosco, DUMMY. Kept segment: Opie &amp; Ron — Howard Stern calls out Opie, Opie Unfiltered clips, Ron returns, Opie's Christmas/Philly storm rant (orig 2:43:39–3:17:15). Everything else removed.</description>
+      <pubDate>Thu, 24 Dec 2026 15:59:00 GMT</pubDate>
+      <guid isPermaLink="false">urn:watp-cut:ep790</guid>
+      <enclosure url="https://MasterThePickles.github.io/clips-feed-6b61297y/WATP-Ep790-segments-only.mp3" length="31445019" type="audio/mpeg"/>
+      <itunes:duration>0:33:26</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+    </item>
     <item>
       <title>WATP Ep788 — segments only: Stuttering John + Opie</title>
       <description>Cut from Ep788 - Clearwater Chad, StutJo, Opie, Jerry Banfield, Howard Stern, Sarah Getchell. Kept segments: (1) Stuttering John — lawsuit/clip package + Cameos (orig 1:25:41–1:50:25); (2) Howard Stern / Opie block — Howard calls out Opie, Opie Unfiltered clips, Opie &amp; Ron Rockefeller walk (orig 2:30:44–3:19:44). Everything else removed.</description>
