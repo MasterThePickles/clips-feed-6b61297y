@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WATP — Segments Only (Private)</title>
+    <link>https://MasterThePickles.github.io/clips-feed-6b61297y/</link>
+    <description>Private feed for Eric. Who Are These Podcasts? episodes cut down to only the Opie / Stuttering John / Maddox segments. Not the official WATP feed.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 21:09:49 GMT</lastBuildDate>
+    <atom:link href="https://MasterThePickles.github.io/clips-feed-6b61297y/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>Muse for Eric</itunes:author>
+    <itunes:explicit>yes</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>WATP Ep788 — segments only: Stuttering John + Opie</title>
+      <description>Cut from Ep788 - Clearwater Chad, StutJo, Opie, Jerry Banfield, Howard Stern, Sarah Getchell. Kept segments: (1) Stuttering John — lawsuit/clip package + Cameos (orig 1:25:41–1:50:25); (2) Howard Stern / Opie block — Howard calls out Opie, Opie Unfiltered clips, Opie &amp; Ron Rockefeller walk (orig 2:30:44–3:19:44). Everything else removed.</description>
+      <pubDate>Thu, 17 Dec 2026 17:18:00 GMT</pubDate>
+      <guid isPermaLink="false">urn:watp-cut:ep788</guid>
+      <enclosure url="https://MasterThePickles.github.io/clips-feed-6b61297y/WATP-Ep788-segments-only.mp3" length="69115243" type="audio/mpeg"/>
+      <itunes:duration>1:13:44</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+    </item>
+    <item>
+      <title>WATP Ep789 — segments only: Opie &amp; Ron</title>
+      <description>Cut from Ep789 - Something's Burning, Bert Kreischer, Opie &amp; Ron, Jerry Banfield, Artie Fletcher. Kept segment: Opie — Howard Stern talked about Opie, Opie Unfiltered clips (orig 1:41:45–2:24:42). Everything else removed.</description>
+      <pubDate>Sun, 20 Dec 2026 16:44:00 GMT</pubDate>
+      <guid isPermaLink="false">urn:watp-cut:ep789</guid>
+      <enclosure url="https://MasterThePickles.github.io/clips-feed-6b61297y/WATP-Ep789-segments-only.mp3" length="38722929" type="audio/mpeg"/>
+      <itunes:duration>0:42:57</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+    </item>
+    <item>
+      <title>WATP Ep787 — segments only: Stuttering John + Opie</title>
+      <description>Cut from Ep787 - MAXXEDshow, Opie, Jerry Banfield, Chad Zumock, Clearwater Chad. Kept segments: (1) Stuttering John — credit-card lawsuit / Best Buy purchase (orig 1:17:49–1:23:04); (2) Opie — Opie Unfiltered / FU Friday (orig 1:42:13–2:08:53). Everything else removed.</description>
+      <pubDate>Sun, 13 Dec 2026 09:03:00 GMT</pubDate>
+      <guid isPermaLink="false">urn:watp-cut:ep787</guid>
+      <enclosure url="https://MasterThePickles.github.io/clips-feed-6b61297y/WATP-Ep787-segments-only.mp3" length="31465699" type="audio/mpeg"/>
+      <itunes:duration>0:31:55</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+    </item>
+  </channel>
+</rss>
