@@ -7,19 +7,19 @@
     <link>https://MasterThePickles.github.io/clips-feed-6b61297y/</link>
     <description>Private feed for Eric. Who Are These Podcasts? episodes cut down to only the Opie / Stuttering John / Maddox segments. Not the official WATP feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:05:20 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:28:03 GMT</lastBuildDate>
     <atom:link href="https://MasterThePickles.github.io/clips-feed-6b61297y/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Muse for Eric</itunes:author>
     <itunes:explicit>yes</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <itunes:image href="https://MasterThePickles.github.io/clips-feed-6b61297y/artwork-watp.jpg"/>
+    <itunes:image href="https://MasterThePickles.github.io/clips-feed-6b61297y/artwork-watp-v2.jpg"/>
     <item>
       <title>WATP Ep790 — segments only: Opie &amp; Ron</title>
       <description>Cut from Ep790 - Ian Somerhalder, Tony Michaels, Opie &amp; Ron, Jerry Banfield, Mario Bosco, DUMMY. Kept segment: Opie &amp; Ron — Howard Stern calls out Opie, Opie Unfiltered clips, Ron returns, Opie's Christmas/Philly storm rant (orig 2:43:39–3:17:15). Everything else removed.</description>
       <pubDate>Thu, 24 Dec 2026 15:59:00 GMT</pubDate>
       <guid isPermaLink="false">urn:watp-cut:ep790</guid>
       <enclosure url="https://MasterThePickles.github.io/clips-feed-6b61297y/WATP-Ep790-segments-only.mp3" length="31629015" type="audio/mpeg"/>
-      <itunes:image href="https://MasterThePickles.github.io/clips-feed-6b61297y/artwork-watp.jpg"/>
+      <itunes:image href="https://MasterThePickles.github.io/clips-feed-6b61297y/artwork-watp-v2.jpg"/>
       <itunes:duration>0:33:26</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
     </item>
@@ -29,7 +29,7 @@
       <pubDate>Thu, 17 Dec 2026 17:18:00 GMT</pubDate>
       <guid isPermaLink="false">urn:watp-cut:ep788</guid>
       <enclosure url="https://MasterThePickles.github.io/clips-feed-6b61297y/WATP-Ep788-segments-only.mp3" length="69299239" type="audio/mpeg"/>
-      <itunes:image href="https://MasterThePickles.github.io/clips-feed-6b61297y/artwork-watp.jpg"/>
+      <itunes:image href="https://MasterThePickles.github.io/clips-feed-6b61297y/artwork-watp-v2.jpg"/>
       <itunes:duration>1:13:44</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
     </item>
@@ -39,7 +39,7 @@
       <pubDate>Sun, 20 Dec 2026 16:44:00 GMT</pubDate>
       <guid isPermaLink="false">urn:watp-cut:ep789</guid>
       <enclosure url="https://MasterThePickles.github.io/clips-feed-6b61297y/WATP-Ep789-segments-only.mp3" length="38908588" type="audio/mpeg"/>
-      <itunes:image href="https://MasterThePickles.github.io/clips-feed-6b61297y/artwork-watp.jpg"/>
+      <itunes:image href="https://MasterThePickles.github.io/clips-feed-6b61297y/artwork-watp-v2.jpg"/>
       <itunes:duration>0:42:57</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
     </item>
@@ -49,7 +49,7 @@
       <pubDate>Sun, 13 Dec 2026 09:03:00 GMT</pubDate>
       <guid isPermaLink="false">urn:watp-cut:ep787</guid>
       <enclosure url="https://MasterThePickles.github.io/clips-feed-6b61297y/WATP-Ep787-segments-only.mp3" length="31649695" type="audio/mpeg"/>
-      <itunes:image href="https://MasterThePickles.github.io/clips-feed-6b61297y/artwork-watp.jpg"/>
+      <itunes:image href="https://MasterThePickles.github.io/clips-feed-6b61297y/artwork-watp-v2.jpg"/>
       <itunes:duration>0:31:55</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
     </item>
