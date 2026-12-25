@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Dick Show — No Johnny (Private)</title>
+    <link>https://MasterThePickles.github.io/clips-feed-6b61297y/</link>
+    <description>Private feed for Eric. The Dick Show episodes with every instance of co-host Johnny the Audio Engineer cut out. Dick Masterson, guests, callers and clips remain. Not the official Dick Show feed.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 25 Dec 2026 00:31:23 GMT</lastBuildDate>
+    <atom:link href="https://MasterThePickles.github.io/clips-feed-6b61297y/dickshow-feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>Muse for Eric</itunes:author>
+    <itunes:explicit>yes</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Episode 535 - Dick on Horse Healing (No Johnny edit)</title>
+      <description>TRIAL edit of Episode 535 - Dick on Horse Healing (originally 1:38:08, published 20 Dec 2026). Every detected instance of Johnny the Audio Engineer speaking has been cut (about 27.6 minutes removed); Dick Masterson, guests, callers, voicemails and played clips remain in order. Method: speaker diarisation + voice-embedding clustering, three passes. Short interjections or lines spoken while doing impressions may occasionally slip through — this trial is for judging whether the quality is good enough to automate.</description>
+      <pubDate>Sun, 20 Dec 2026 22:22:00 GMT</pubDate>
+      <guid isPermaLink="false">urn:dickshow-nojohnny:ep535</guid>
+      <enclosure url="https://MasterThePickles.github.io/clips-feed-6b61297y/DickShow-Ep535-no-johnny.mp3" length="70435275" type="audio/mpeg"/>
+      <itunes:duration>1:10:31</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+    </item>
+  </channel>
+</rss>
